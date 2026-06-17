@@ -1,0 +1,74 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.navbar{
+    padding:15px;
+    overflow:hidden;
+}
+
+.logo{
+    float:left; 
+}
+
+.menu{
+    text-align: center;
+}
+
+.menu a{
+    
+    margin-left:20px;
+    display:inline-block; 
+   
+
+    
+}
+
+.b1{
+    float: right;
+    color:blue;
+    background-color:rgb(205, 246, 246);
+    border: none;
+   }
+
+
+.hero{
+    width: 90%;
+    margin: 50px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.text{
+    width:20%;
+    float:left;
+    margin-top: 10vh;
+    margin-left: 10%;
+.p1{
+    width: 150%;
+
+    }
+}
+
+.image{
+    width:60vh;
+    float:right;
+    margin-right: 30vh;
+}
+
+.image img{
+    width:100%;
+    display:block;
+}
+
+button{
+    padding:20px 20px;
+    margin-top:15px;
+    border-radius: 10px;
+    border: none;
+    color:white;
+    background-color: rgb(40, 195, 226);
+}
+
